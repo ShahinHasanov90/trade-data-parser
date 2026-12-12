@@ -36,3 +36,8 @@ add_executable(run_tests
 target_link_libraries(run_tests tdparser)
 enable_testing()
 add_test(NAME unit_tests COMMAND run_tests)
+
+# Benchmark (see `make bench`)
+add_executable(gen_trade_csv bench/gen_trade_csv.c)
+add_executable(bench_csv bench/bench_csv.c)
+target_link_libraries(bench_csv tdparser)

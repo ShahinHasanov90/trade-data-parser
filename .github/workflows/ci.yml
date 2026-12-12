@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build (Release)
+        run: make build
+
+      - name: Unit tests
+        run: make test
+
+      # Smoke test only: checks the benchmark builds, runs, and that the
+      # parser returns the expected row/field counts. No speed is asserted
+      # (CI runners are shared).
+      - name: Benchmark smoke test
+        run: make bench BENCH_ROWS=20000 BENCH_RUNS=1
