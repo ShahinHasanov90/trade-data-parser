@@ -12,16 +12,16 @@ extern int tests_run, tests_passed, tests_failed;
 void test_field(void) {
     TEST_SUITE("Field Conversion");
 
-    field_value_t f;
-    f.type = FIELD_STRING;
-    TEST_ASSERT(f.type == FIELD_STRING, "field type assignment works");
+    tdp_value_t f;
+    f.type = TDP_FIELD_STRING;
+    TEST_ASSERT(f.type == TDP_FIELD_STRING, "field type assignment works");
 
-    f.type = FIELD_INTEGER;
-    TEST_ASSERT(f.type == FIELD_INTEGER, "integer type assignment");
+    f.type = TDP_FIELD_INTEGER;
+    TEST_ASSERT(f.type == TDP_FIELD_INTEGER, "integer type assignment");
 
-    f.type = FIELD_FLOAT;
-    TEST_ASSERT(f.type == FIELD_FLOAT, "float type assignment");
+    f.type = TDP_FIELD_FLOAT;
+    TEST_ASSERT(f.type == TDP_FIELD_FLOAT, "float type assignment");
 
-    f.type = FIELD_DATE;
-    TEST_ASSERT(f.type == FIELD_DATE, "date type assignment");
+    f.type = TDP_FIELD_DATE;
+    TEST_ASSERT(f.type == TDP_FIELD_DATE, "date type assignment");
 }
