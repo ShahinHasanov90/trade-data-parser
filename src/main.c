@@ -1,6 +1,6 @@
 /**
  * Trade Data Parser - CLI Entry Point
- * Convert between customs data formats, validate, extract fields.
+ * Convert between trade data formats, validate, extract fields.
  */
 
 #include <stdio.h>

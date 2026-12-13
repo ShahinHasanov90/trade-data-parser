@@ -4,7 +4,7 @@
 ![CMake](https://img.shields.io/badge/build-CMake-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-brightgreen.svg)
 
-High-throughput customs data format parser. Handles CSV, fixed-width, and structured trade message formats. Memory-mapped I/O, zero-copy field access, streaming API for processing files larger than RAM.
+Parser for trade data formats. Handles CSV, fixed-width, and structured trade message formats. Memory-mapped I/O, zero-copy field access, streaming API for processing files larger than RAM.
 
 ## Supported Formats
 
@@ -16,7 +16,7 @@ High-throughput customs data format parser. Handles CSV, fixed-width, and struct
 
 ## Performance
 
-- **2 GB/sec** CSV parsing on modern hardware (memory-mapped, zero-copy)
+- Memory-mapped, zero-copy CSV parsing (no published benchmark yet)
 - Streaming API processes files larger than available RAM
 - Minimal memory allocations during parsing
 
@@ -54,7 +54,7 @@ make clean    # Clean build artifacts
 ./trade_parser -i declarations.csv -f csv --validate
 
 # Parse fixed-width format
-./trade_parser -i customs.fixed -f fixed -c config/fixed_format.conf -o output.csv -t csv
+./trade_parser -i records.fixed -f fixed -c config/fixed_format.conf -o output.csv -t csv
 
 # Extract specific fields
 ./trade_parser -i input.csv -f csv --fields hs_code,country_origin,value

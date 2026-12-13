@@ -1,5 +1,5 @@
 /**
- * Field validation for customs trade data.
+ * Field validation for trade data.
  * HS codes, ISO country/currency codes, date ranges.
  */
 

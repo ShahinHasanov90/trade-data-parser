@@ -2,7 +2,7 @@
  * @file edifact_parser.h
  * @brief Simple EDIFACT/CUSCAR message segment parser.
  *
- * Parses UN/EDIFACT-like messages used in customs declarations.
+ * Parses UN/EDIFACT-like messages used in import declarations.
  * Supports UNH/UNT message delimiters, segment extraction, and
  * composite data element splitting.
  */
